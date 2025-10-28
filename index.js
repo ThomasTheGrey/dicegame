@@ -5,7 +5,7 @@ function randomSource() {
     return("images/" + randomDiceImage);
 }
 
-document.addEventListener("DOMContentLoaded", function() {
+
     var source1 = randomSource();
     var source2 = randomSource();
     
@@ -20,5 +20,3 @@ document.addEventListener("DOMContentLoaded", function() {
     }
     
     console.log("Neue Bilder:", img1Src, img2Src); // 🧠 Zum Testen in der Browser-Konsole
-
-});
